@@ -72,11 +72,11 @@ DermaNLP/
 │   ├── eda.ipynb
 │   ├── ner_pipeline.ipynb
 │   ├── embeddings_FAISS.ipynb
-│   └── evaluation.ipynb
 ├── src/
 │   ├── ner_pipeline.py
 │   ├── embeddings.py
 │   └── retrieval.py
+|   └── evaluation.py
 ├── app.py
 └── requirements.txt
 

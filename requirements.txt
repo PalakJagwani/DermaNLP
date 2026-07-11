@@ -1,0 +1,9 @@
+spacy 
+sentence-transformers 
+faiss-cpu 
+streamlit 
+pandas 
+numpy
+matplotlib
+seaborn 
+scikit-learn
